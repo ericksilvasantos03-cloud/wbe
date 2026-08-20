@@ -1,0 +1,34 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>blog</title>
+         <style>
+            header{
+            background-color: #410E67;
+             color:#FFFFFF;
+             text-align: center ;
+            }
+          main{
+            background-color: #FFFFFF;
+            color: #410E67;
+
+          }   
+         </style>
+
+    </head>
+    <body>
+        <h1>Meu blog tech
+        <p>Vou compartilhar conhecimentos sobre tecnologia e programação</p>
+
+
+        <h2>meu primeiro post <h2>
+         <P>por: Erick da silva santos</P>   
+        <p>boas vindas ao meu novo blog aqui vou compartilhar dicas  de programação e curiosidades a area de tcnologia.</p>
+        
+
+    </body>
+</html>
